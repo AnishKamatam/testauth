@@ -1,3 +1,1 @@
-# Supabase Auth Demo
-
-A demo project to show how to set up authorization with Supabase in Next.js.
+This project was me trying to teach my friend how to set up a auth with supabase + branches and like prs.
